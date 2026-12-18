@@ -103,6 +103,9 @@ This is a personal collection of scripts, tools, and projects covering:
 - **Title (first line) MUST be 72 characters or fewer**, including the
   `type(scope):` prefix
 - Commit descriptions should be a bullet list of changes made
+- Bullet lines in commit messages may be unlimited width
+- Keep each commit bullet on a single line; the 80-character
+  line limit applies to markdown files, not commit messages
 - **Do NOT wrap description lines** - each bullet is a single line of
   unlimited character width
 - Separate the title from the description with one blank line
